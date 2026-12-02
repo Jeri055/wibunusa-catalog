@@ -3007,6 +3007,11 @@
      "ep": 8,
      "title": "Pendekar Ajaib Rayearth Episode 8 - Sub Indo | Dub JP ",
      "videoId": "2wr7gsAIfxQ"
+    },
+    {
+     "ep": 9,
+     "title": "Pendekar Ajaib Rayearth Episode 9 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+     "videoId": "3kEdfum4CNg"
     }
    ],
    "eps": 20,
@@ -3020,7 +3025,7 @@
    "jp": "魔法騎士（マジックナイト）レイアース",
    "kitsuId": "399",
    "likes": "—",
-   "linkNote": "Episode 1–3 dan 6–8 (video penuh, Sub Indo | Dub JP) terverifikasi langsung dari kanal Ani-One Indonesia, 22 dan 26 Nov 2026. Episode 4–5 belum ditemukan ID-nya.",
+   "linkNote": "Episode 1–3 dan 6–9 (video penuh, Sub Indo | Dub JP) terverifikasi langsung dari kanal Ani-One Indonesia, 22 dan 26 Nov serta 2 Des 2026. Episode 4–5 belum ditemukan ID-nya.",
    "linkStatus": "partial",
    "mono": "魔",
    "poster": "https://media.kitsu.app/anime/399/poster_image/large-48c96bcea6b9575d2bb3b43053de656b.jpeg",
@@ -3092,5 +3097,5 @@
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
  "updatedAt": "2026-12-02",
- "version": 3.2
+ "version": 3.3
 }
