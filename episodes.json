@@ -2954,6 +2954,11 @@
      "ep": 76,
      "title": "Gintama Season 2 Episode 76 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
      "videoId": "HKQyxoR3wzE"
+    },
+    {
+     "ep": 77,
+     "title": "Gintama Season 2 Episode 77 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+     "videoId": "BoxGc6S3Lq4"
     }
    ],
    "eps": 51,
@@ -2967,7 +2972,7 @@
    "jp": "銀魂'",
    "kitsuId": "5971",
    "likes": "—",
-   "linkNote": "Episode 69–74 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 22 Nov 2026.",
+   "linkNote": "Episode 69–77 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 3 Des 2026.",
    "linkStatus": "partial",
    "mono": "銀",
    "poster": "https://media.kitsu.app/anime/poster_images/5971/large.jpg",
@@ -3106,6 +3111,6 @@
   }
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
- "updatedAt": "2026-12-02",
- "version": 3.4
+ "updatedAt": "2026-12-03",
+ "version": 3.5
 }
