@@ -521,9 +521,14 @@
           "ep": 10,
           "title": "Reinkarnasi Santa Agung yang Menyembunyikan Jati Dirinya Sebagai Santa - Eps 10 [Takarir Indonesia]",
           "videoId": "3-STbK-LnO0"
+        },
+        {
+          "ep": 11,
+          "title": "Reinkarnasi Santa Agung yang Menyembunyikan Jati Dirinya Sebagai Santa - Eps 11 [Takarir Indonesia]",
+          "videoId": "VdCmurWndGw"
         }
       ],
-      "eps": 10,
+      "eps": 11,
       "genres": [
         "Fantasy",
         "Romance",
@@ -534,7 +539,7 @@
       "jp": "転生した大聖女",
       "kitsuId": "50850",
       "likes": "35 rb",
-      "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 3 Okt 2026 dengan Episode 1+2 sekaligus, lalu tiap Sabtu 20.00 WIB — jadwal resmi e-muse). 10 episode terbit per 28 Nov 2026. Episode 5, 6, 7, 8, 9, dan 10 terverifikasi langsung dari kanal Muse Indonesia (RSS kanal + halaman video, 2026-11-18, 20, 21, dan 28 Nov 2026); audio Jepang + takarir Indonesia. Episode 1–4 belum berhasil ditemukan ID-nya lewat pencarian teks.",
+      "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 3 Okt 2026 dengan Episode 1+2 sekaligus, lalu tiap Sabtu 20.00 WIB — jadwal resmi e-muse). 11 episode terbit per 5 Des 2026. Episode 5, 6, 7, 8, 9, 10, dan 11 terverifikasi langsung dari kanal Muse Indonesia (RSS kanal + halaman video, 2026-11-18, 20, 21, dan 28 Nov 2026; Ep 11 pada 6 Des 2026); audio Jepang + takarir Indonesia. Episode 1–4 belum berhasil ditemukan ID-nya lewat pencarian teks.",
       "linkStatus": "partial",
       "mono": "聖",
       "poster": "https://media.kitsu.app/anime/50850/poster_image/large-eec4d1d89df41fa255c7619aea435642.jpeg",
@@ -1589,6 +1594,11 @@
           "ep": 12,
           "title": "Tokyo Revengers - Episode 12 [Takarir Indonesia]",
           "videoId": "M8UvyD7vsZA"
+        },
+        {
+          "ep": 13,
+          "title": "Tokyo Revengers - Episode 13 [Takarir Indonesia]",
+          "videoId": "YM9w17Zy8mY"
         }
       ],
       "eps": 24,
@@ -1602,7 +1612,7 @@
       "jp": "東京リベンジャーズ",
       "kitsuId": "43321",
       "likes": "243 rb",
-      "linkNote": "Musim pertama termasuk daftar judul distribusi resmi Muse Communication (Wikipedia, catatan: musim pertama saja). Episode 1-12 terverifikasi langsung dari kanal resmi Muse Indonesia, 23 Nov 2026 (Ep 1-3, 5-12) dan 27 Nov 2026 (Ep 4, videoId Bik3142cmPk, durasi 1422 dtk, oEmbed author Muse Indonesia); [Takarir Indonesia] = audio Jepang + subtitle Indonesia.",
+      "linkNote": "Musim pertama termasuk daftar judul distribusi resmi Muse Communication (Wikipedia, catatan: musim pertama saja). Episode 1-13 terverifikasi langsung dari kanal resmi Muse Indonesia, 23 Nov 2026 (Ep 1-3, 5-12), 27 Nov 2026 (Ep 4, videoId Bik3142cmPk, durasi 1422 dtk, oEmbed author Muse Indonesia), dan 6 Des 2026 (Ep 13, videoId YM9w17Zy8mY, RSS kanal + halaman video); [Takarir Indonesia] = audio Jepang + subtitle Indonesia.",
       "linkStatus": "partial",
       "mono": "東",
       "poster": "https://media.kitsu.app/anime/poster_images/43321/large.jpg",
@@ -2974,6 +2984,11 @@
           "ep": 78,
           "title": "Gintama Season 2 Episode 78 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
           "videoId": "HVT4eLiZ4tQ"
+        },
+        {
+          "ep": 79,
+          "title": "Gintama Season 2 Episode 79 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+          "videoId": "bK-7TvpWM48"
         }
       ],
       "eps": 51,
@@ -2987,7 +3002,7 @@
       "jp": "銀魂'",
       "kitsuId": "5971",
       "likes": "—",
-      "linkNote": "Episode 69–78 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 4 Des 2026.",
+      "linkNote": "Episode 69–79 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 4 Des 2026 (Ep 69–78) dan 6 Des 2026 (Ep 79).",
       "linkStatus": "partial",
       "mono": "銀",
       "poster": "https://media.kitsu.app/anime/poster_images/5971/large.jpg",
@@ -3126,6 +3141,6 @@
     }
   },
   "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
-  "updatedAt": "2026-12-05",
-  "version": 3.7
+  "updatedAt": "2026-12-06",
+  "version": 3.8
 }
