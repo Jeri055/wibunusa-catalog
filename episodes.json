@@ -1639,6 +1639,11 @@
      "ep": 18,
      "title": "Tokyo Revengers - Episode 18 [Takarir Indonesia]",
      "videoId": "n-CWKHwhvdk"
+    },
+    {
+     "ep": 19,
+     "title": "Tokyo Revengers - Episode 19 [Takarir Indonesia]",
+     "videoId": "ltl8r_yWsk8"
     }
    ],
    "eps": 24,
@@ -1652,7 +1657,7 @@
    "jp": "東京リベンジャーズ",
    "kitsuId": "43321",
    "likes": "243 rb",
-   "linkNote": "Musim pertama termasuk daftar judul distribusi resmi Muse Communication (Wikipedia, catatan: musim pertama saja). Episode 1-13 terverifikasi langsung dari kanal resmi Muse Indonesia, 23 Nov 2026 (Ep 1-3, 5-12), 27 Nov 2026 (Ep 4, videoId Bik3142cmPk, durasi 1422 dtk, oEmbed author Muse Indonesia), dan 6 Des 2026 (Ep 13, videoId YM9w17Zy8mY, RSS kanal + halaman video); [Takarir Indonesia] = audio Jepang + subtitle Indonesia. Episode 14 terverifikasi 6 Des 2026 (videoId DT5TufrEZkQ, RSS kanal + oEmbed, author Muse Indonesia). Episode 16 terverifikasi 8 Des 2026 (videoId OVTCxrTTSqw, RSS kanal + oEmbed, author Muse Indonesia). Episode 18 terverifikasi 10 Des 2026 (videoId n-CWKHwhvdk, RSS kanal + oEmbed, author Muse Indonesia @MuseIndonesia; [Takarir Indonesia] = audio Jepang + subtitle Indonesia).",
+   "linkNote": "Musim pertama termasuk daftar judul distribusi resmi Muse Communication (Wikipedia, catatan: musim pertama saja). Episode 1-13 terverifikasi langsung dari kanal resmi Muse Indonesia, 23 Nov 2026 (Ep 1-3, 5-12), 27 Nov 2026 (Ep 4, videoId Bik3142cmPk, durasi 1422 dtk, oEmbed author Muse Indonesia), dan 6 Des 2026 (Ep 13, videoId YM9w17Zy8mY, RSS kanal + halaman video); [Takarir Indonesia] = audio Jepang + subtitle Indonesia. Episode 14 terverifikasi 6 Des 2026 (videoId DT5TufrEZkQ, RSS kanal + oEmbed, author Muse Indonesia). Episode 16 terverifikasi 8 Des 2026 (videoId OVTCxrTTSqw, RSS kanal + oEmbed, author Muse Indonesia). Episode 18 terverifikasi 10 Des 2026 (videoId n-CWKHwhvdk, RSS kanal + oEmbed, author Muse Indonesia @MuseIndonesia; [Takarir Indonesia] = audio Jepang + subtitle Indonesia). Episode 19 terverifikasi 11 Des 2026 (videoId ltl8r_yWsk8, RSS kanal + oEmbed, author Muse Indonesia @MuseIndonesia; [Takarir Indonesia] = audio Jepang + subtitle Indonesia).",
    "linkStatus": "partial",
    "mono": "東",
    "poster": "https://media.kitsu.app/anime/poster_images/43321/large.jpg",
@@ -3273,5 +3278,5 @@
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
  "updatedAt": "2026-12-11",
- "version": "4.5"
+ "version": "4.6"
 }
