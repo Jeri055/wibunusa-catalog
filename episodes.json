@@ -463,9 +463,14 @@
      "ep": 7,
      "title": "Pernikahan Kunang-kunang - Episode 07 [Takarir Indonesia]",
      "videoId": "sGJjbEB8vTg"
+    },
+    {
+     "ep": 8,
+     "title": "Pernikahan Kunang-kunang - Episode 08 [Takarir Indonesia]",
+     "videoId": "riqu1xvpJx0"
     }
    ],
-   "eps": 7,
+   "eps": 8,
    "genres": [
     "Romance",
     "Drama",
@@ -476,7 +481,7 @@
    "jp": "ホタルの嫁入り",
    "kitsuId": "50471",
    "likes": "63 rb",
-   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 23.00 WIB — jadwal resmi e-muse). 7 episode terbit per 4 Des 2026. Episode 1–5 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20–21 Nov 2026; episode 5 terverifikasi 21 Nov 2026 (videoId XzL3LGkh6w0). Episode 6 terverifikasi langsung dari kanal Muse Indonesia, 28 Nov 2026 (videoId xZlm6QeVFSg). Episode 7 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId sGJjbEB8vTg).",
+   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 23.00 WIB — jadwal resmi e-muse). 8 episode terbit per 12 Des 2026. Episode 1–5 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20–21 Nov 2026; episode 5 terverifikasi 21 Nov 2026 (videoId XzL3LGkh6w0). Episode 6 terverifikasi langsung dari kanal Muse Indonesia, 28 Nov 2026 (videoId xZlm6QeVFSg). Episode 7 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId sGJjbEB8vTg). Episode 8 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 12 Des 2026 (videoId riqu1xvpJx0).",
    "linkStatus": "partial",
    "mono": "ホ",
    "poster": "https://media.kitsu.app/anime/50471/poster_image/large-9a05f244f74b31ac1d41074ec61d4f38.jpeg",
@@ -3039,6 +3044,11 @@
      "ep": 80,
      "title": "Gintama Season 2 Episode 80 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
      "videoId": "nciyD9pAfIM"
+    },
+    {
+     "ep": 81,
+     "title": "Gintama Season 2 Episode 81 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+     "videoId": "SEFjwFLbRjI"
     }
    ],
    "eps": 51,
@@ -3052,7 +3062,7 @@
    "jp": "銀魂'",
    "kitsuId": "5971",
    "likes": "—",
-   "linkNote": "Episode 69–80 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 4 Des 2026 (Ep 69–78), 6 Des 2026 (Ep 79), dan 11 Des 2026 (Ep 80).",
+   "linkNote": "Episode 69–81 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 4 Des 2026 (Ep 69–78), 6 Des 2026 (Ep 79), 11 Des 2026 (Ep 80), dan 12 Des 2026 (Ep 81, @AniOneID via oEmbed YouTube).",
    "linkStatus": "partial",
    "mono": "銀",
    "poster": "https://media.kitsu.app/anime/poster_images/5971/large.jpg",
@@ -3277,6 +3287,6 @@
   }
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
- "updatedAt": "2026-12-11",
- "version": "4.6"
+ "updatedAt": "2026-12-12",
+ "version": "4.7"
 }
