@@ -3114,6 +3114,11 @@
      "ep": 85,
      "title": "Gintama Season 2 Episode 85 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
      "videoId": "8IUR2eeOUNA"
+    },
+    {
+     "ep": 86,
+     "title": "Gintama Season 2 Episode 86 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+     "videoId": "X3uj0NWrSnQ"
     }
    ],
    "eps": 51,
@@ -3127,7 +3132,7 @@
    "jp": "銀魂'",
    "kitsuId": "5971",
    "likes": "—",
-   "linkNote": "Episode 69–81 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 4 Des 2026 (Ep 69–78), 6 Des 2026 (Ep 79), 11 Des 2026 (Ep 80), dan 12 Des 2026 (Ep 81, @AniOneID via oEmbed YouTube).",
+   "linkNote": "Episode 69–81 Season 2 (video penuh, Sub Indo | Dub JP; nomor episode mengikuti judul resmi Ani-One) terverifikasi langsung dari kanal Ani-One Indonesia, 4 Des 2026 (Ep 69–78), 6 Des 2026 (Ep 79), 11 Des 2026 (Ep 80), dan 12 Des 2026 (Ep 81, @AniOneID via oEmbed YouTube). Episode 86 terverifikasi tayang publik 17 Des 2026 (videoId X3uj0NWrSnQ, premiere Ani-One Indonesia @AniOneID 17:00 WIB, Sub Indo | Dub JP = audio Jepang + subtitle Indonesia).",
    "linkStatus": "partial",
    "mono": "銀",
    "poster": "https://media.kitsu.app/anime/poster_images/5971/large.jpg",
@@ -3368,5 +3373,5 @@
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
  "updatedAt": "2026-12-17",
- "version": "5.4"
+ "version": "5.5"
 }
