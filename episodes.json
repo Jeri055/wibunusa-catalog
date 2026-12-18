@@ -712,9 +712,14 @@
      "ep": 9,
      "title": "A Certain Item of Dark Side - Episode 09 [Takarir Indonesia]",
      "videoId": "t_7cjSun73E"
+    },
+    {
+     "ep": 10,
+     "title": "A Certain Item of Dark Side - Episode 10 [Takarir Indonesia]",
+     "videoId": "iW5NMtcV4Ng"
     }
    ],
-   "eps": 9,
+   "eps": 10,
    "genres": [
     "Action",
     "Sci-Fi",
@@ -3119,6 +3124,21 @@
      "ep": 86,
      "title": "Gintama Season 2 Episode 86 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
      "videoId": "X3uj0NWrSnQ"
+    },
+    {
+     "ep": 87,
+     "title": "Gintama Season 2 Episode 87 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+     "videoId": "CMwMVX0uT4s"
+    },
+    {
+     "ep": 88,
+     "title": "Gintama Season 2 Episode 88 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+     "videoId": "cMaIkRqxZIk"
+    },
+    {
+     "ep": 89,
+     "title": "Gintama Season 2 Episode 89 - Sub Indo | Dub JP 【 Ani-One Indonesia 】",
+     "videoId": "Ai0U3Ep7x3k"
     }
    ],
    "eps": 51,
@@ -3372,6 +3392,6 @@
   }
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
- "updatedAt": "2026-12-17",
- "version": "5.5"
+ "updatedAt": "2026-12-18",
+ "version": "5.6"
 }
