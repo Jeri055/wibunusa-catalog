@@ -473,9 +473,14 @@
      "ep": 8,
      "title": "Pernikahan Kunang-kunang - Episode 08 [Takarir Indonesia]",
      "videoId": "riqu1xvpJx0"
+    },
+    {
+     "ep": 9,
+     "title": "Pernikahan Kunang-kunang - Episode 09 [Takarir Indonesia]",
+     "videoId": "4GpYdPUx7VA"
     }
    ],
-   "eps": 8,
+   "eps": 9,
    "genres": [
     "Romance",
     "Drama",
@@ -486,7 +491,7 @@
    "jp": "ホタルの嫁入り",
    "kitsuId": "50471",
    "likes": "63 rb",
-   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 23.00 WIB — jadwal resmi e-muse). 8 episode terbit per 12 Des 2026. Episode 1–5 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20–21 Nov 2026; episode 5 terverifikasi 21 Nov 2026 (videoId XzL3LGkh6w0). Episode 6 terverifikasi langsung dari kanal Muse Indonesia, 28 Nov 2026 (videoId xZlm6QeVFSg). Episode 7 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId sGJjbEB8vTg). Episode 8 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 12 Des 2026 (videoId riqu1xvpJx0).",
+   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 23.00 WIB — jadwal resmi e-muse). 9 episode terbit per 19 Des 2026. Episode 1–5 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20–21 Nov 2026; episode 5 terverifikasi 21 Nov 2026 (videoId XzL3LGkh6w0). Episode 6 terverifikasi langsung dari kanal Muse Indonesia, 28 Nov 2026 (videoId xZlm6QeVFSg). Episode 7 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId sGJjbEB8vTg). Episode 8 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 12 Des 2026 (videoId riqu1xvpJx0). Episode 9 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 19 Des 2026 (videoId 4GpYdPUx7VA).",
    "linkStatus": "partial",
    "mono": "ホ",
    "poster": "https://media.kitsu.app/anime/50471/poster_image/large-9a05f244f74b31ac1d41074ec61d4f38.jpeg",
@@ -1069,7 +1074,13 @@
    "channel": "muse",
    "date": "06 Okt 2021",
    "day": 3,
-   "episodes": [],
+   "episodes": [
+    {
+     "ep": 2,
+     "title": "Pembunuh Terhebat di Dunia Reinkarnasi Menjadi Bangsawan Dunia lain - Episode 02 [Takarir Indonesia]",
+     "videoId": "tPaerwaZFpU"
+    }
+   ],
    "eps": 12,
    "genres": [
     "Action",
@@ -1081,8 +1092,8 @@
    "jp": "世界最高の暗殺者",
    "kitsuId": "44393",
    "likes": "97 rb",
-   "linkNote": "Tayang resmi di jaringan kanal YouTube Muse (Muse Asia/Muse Indonesia) menurut Anime News Network / daftar simulcast MyAnimeList. ID video episodenya belum berhasil diverifikasi satu per satu, jadi belum ada tautan putar yang dicantumkan.",
-   "linkStatus": "no-link",
+   "linkNote": "Episode 2 terverifikasi langsung dari kanal Muse Indonesia 18 Des 2026 (judul '[Takarir Indonesia]', kata kunci Sub): audio Jepang + subtitle Indonesia. Episode lain belum masuk katalog.",
+   "linkStatus": "partial",
    "mono": "暗",
    "poster": "https://media.kitsu.app/anime/poster_images/44393/large.jpg",
    "rating": "7.3",
@@ -3392,6 +3403,6 @@
   }
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
- "updatedAt": "2026-12-18",
- "version": "5.6"
+ "updatedAt": "2026-12-19",
+ "version": "5.8"
 }
