@@ -551,9 +551,14 @@
      "ep": 12,
      "title": "Reinkarnasi Santa Agung yang Menyembunyikan Jati Dirinya Sebagai Santa - Eps 12 [Takarir Indonesia]",
      "videoId": "d790h0GjJVo"
+    },
+    {
+     "ep": 13,
+     "title": "Reinkarnasi Santa Agung yang Menyembunyikan Jati Dirinya Sebagai Santa - Eps 13 [Takarir Indonesia]",
+     "videoId": "_j7TmYw95vk"
     }
    ],
-   "eps": 12,
+   "eps": 13,
    "genres": [
     "Fantasy",
     "Romance",
@@ -564,7 +569,7 @@
    "jp": "転生した大聖女",
    "kitsuId": "50850",
    "likes": "35 rb",
-   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 3 Okt 2026 dengan Episode 1+2 sekaligus, lalu tiap Sabtu 20.00 WIB — jadwal resmi e-muse). 12 episode terbit per 12 Des 2026. Episode 5, 6, 7, 8, 9, 10, dan 11 terverifikasi langsung dari kanal Muse Indonesia (RSS kanal + halaman video, 2026-11-18, 20, 21, dan 28 Nov 2026; Ep 11 pada 6 Des 2026); audio Jepang + takarir Indonesia. Episode 1–4 belum berhasil ditemukan ID-nya lewat pencarian teks. Episode 12 terverifikasi 12 Des 2026 (videoId d790h0GjJVo, RSS kanal + oEmbed, author Muse Indonesia @MuseIndonesia; [Takarir Indonesia] = audio Jepang + subtitle Indonesia).",
+   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 3 Okt 2026 dengan Episode 1+2 sekaligus, lalu tiap Sabtu 20.00 WIB — jadwal resmi e-muse). 12 episode terbit per 12 Des 2026. Episode 5, 6, 7, 8, 9, 10, dan 11 terverifikasi langsung dari kanal Muse Indonesia (RSS kanal + halaman video, 2026-11-18, 20, 21, dan 28 Nov 2026; Ep 11 pada 6 Des 2026); audio Jepang + takarir Indonesia. Episode 1–4 belum berhasil ditemukan ID-nya lewat pencarian teks. Episode 12 terverifikasi 12 Des 2026 (videoId d790h0GjJVo, RSS kanal + oEmbed, author Muse Indonesia @MuseIndonesia; [Takarir Indonesia] = audio Jepang + subtitle Indonesia). Episode 13 terverifikasi 20 Des 2026 (videoId _j7TmYw95vk, oEmbed author Muse Indonesia @MuseIndonesia + halaman video lengthSeconds 1420, publishDate 2026-12-19; [Takarir Indonesia] = audio Jepang + subtitle Indonesia).",
    "linkStatus": "partial",
    "mono": "聖",
    "poster": "https://media.kitsu.app/anime/50850/poster_image/large-eec4d1d89df41fa255c7619aea435642.jpeg",
@@ -3403,6 +3408,6 @@
   }
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
- "updatedAt": "2026-12-19",
- "version": "5.8"
+ "updatedAt": "2026-12-20",
+ "version": "5.9"
 }
