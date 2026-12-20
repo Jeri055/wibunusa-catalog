@@ -1089,6 +1089,11 @@
      "ep": 3,
      "title": "Pembunuh Terhebat di Dunia Reinkarnasi Menjadi Bangsawan Dunia lain - Episode 03 [Takarir Indonesia]",
      "videoId": "c5yW_mCMFtI"
+    },
+    {
+     "ep": 4,
+     "title": "Pembunuh Terhebat di Dunia Reinkarnasi Menjadi Bangsawan Dunia lain - Episode 04 [Takarir Indonesia]",
+     "videoId": "LpeFiC81R3s"
     }
    ],
    "eps": 12,
@@ -1102,7 +1107,7 @@
    "jp": "世界最高の暗殺者",
    "kitsuId": "44393",
    "likes": "97 rb",
-   "linkNote": "Episode 2 terverifikasi langsung dari kanal Muse Indonesia 18 Des 2026 (judul '[Takarir Indonesia]', kata kunci Sub): audio Jepang + subtitle Indonesia. Episode lain belum masuk katalog. Episode 3 terverifikasi 20 Des 2026 (videoId c5yW_mCMFtI, feed kanal Muse Indonesia + oEmbed author Muse Indonesia @MuseIndonesia, publishDate 2026-12-19, durasi 1420 dtk; [Takarir Indonesia] = audio Jepang + subtitle Indonesia).",
+   "linkNote": "Episode 2 terverifikasi langsung dari kanal Muse Indonesia 18 Des 2026 (judul '[Takarir Indonesia]', kata kunci Sub): audio Jepang + subtitle Indonesia. Episode lain belum masuk katalog. Episode 3 terverifikasi 20 Des 2026 (videoId c5yW_mCMFtI, feed kanal Muse Indonesia + oEmbed author Muse Indonesia @MuseIndonesia, publishDate 2026-12-19, durasi 1420 dtk; [Takarir Indonesia] = audio Jepang + subtitle Indonesia). Episode 4 terverifikasi 20 Des 2026 (videoId LpeFiC81R3s, oEmbed author Muse Indonesia @MuseIndonesia; [Takarir Indonesia] = audio Jepang + subtitle Indonesia).",
    "linkStatus": "partial",
    "mono": "暗",
    "poster": "https://media.kitsu.app/anime/poster_images/44393/large.jpg",
@@ -3414,5 +3419,5 @@
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
  "updatedAt": "2026-12-20",
- "version": "5.10"
+ "version": "5.11"
 }
