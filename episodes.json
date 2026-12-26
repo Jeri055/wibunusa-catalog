@@ -483,9 +483,14 @@
      "ep": 9,
      "title": "Pernikahan Kunang-kunang - Episode 09 [Takarir Indonesia]",
      "videoId": "4GpYdPUx7VA"
+    },
+    {
+     "ep": 10,
+     "title": "Pernikahan Kunang-kunang - Episode 10 [Takarir Indonesia]",
+     "videoId": "1-o5P7eiyw0"
     }
    ],
-   "eps": 9,
+   "eps": 10,
    "genres": [
     "Romance",
     "Drama",
@@ -496,7 +501,7 @@
    "jp": "ホタルの嫁入り",
    "kitsuId": "50471",
    "likes": "63 rb",
-   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 23.00 WIB — jadwal resmi e-muse). 9 episode terbit per 19 Des 2026. Episode 1–5 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20–21 Nov 2026; episode 5 terverifikasi 21 Nov 2026 (videoId XzL3LGkh6w0). Episode 6 terverifikasi langsung dari kanal Muse Indonesia, 28 Nov 2026 (videoId xZlm6QeVFSg). Episode 7 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId sGJjbEB8vTg). Episode 8 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 12 Des 2026 (videoId riqu1xvpJx0). Episode 9 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 19 Des 2026 (videoId 4GpYdPUx7VA).",
+   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 23.00 WIB — jadwal resmi e-muse). 10 episode terbit per 26 Des 2026. Episode 1–5 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20–21 Nov 2026; episode 5 terverifikasi 21 Nov 2026 (videoId XzL3LGkh6w0). Episode 6 terverifikasi langsung dari kanal Muse Indonesia, 28 Nov 2026 (videoId xZlm6QeVFSg). Episode 7 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId sGJjbEB8vTg). Episode 8 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 12 Des 2026 (videoId riqu1xvpJx0). Episode 9 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 19 Des 2026 (videoId 4GpYdPUx7VA). Episode 10 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube), 26 Des 2026 (videoId 1-o5P7eiyw0).",
    "linkStatus": "partial",
    "mono": "ホ",
    "poster": "https://media.kitsu.app/anime/50471/poster_image/large-9a05f244f74b31ac1d41074ec61d4f38.jpeg",
@@ -737,9 +742,14 @@
      "ep": 10,
      "title": "A Certain Item of Dark Side - Episode 10 [Takarir Indonesia]",
      "videoId": "iW5NMtcV4Ng"
+    },
+    {
+     "ep": 11,
+     "title": "A Certain Item of Dark Side - Episode 11 [Takarir Indonesia]",
+     "videoId": "M2yi6T8HjsQ"
     }
    ],
-   "eps": 10,
+   "eps": 11,
    "genres": [
     "Action",
     "Sci-Fi",
@@ -750,7 +760,7 @@
    "jp": "とある暗部の少女共棲",
    "kitsuId": "49564",
    "likes": "27 rb",
-   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 22.30 WIB — jadwal resmi e-muse). 9 episode terbit per 4 Des 2026. Episode 1–8 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20 dan 28 Nov 2026. Episode 9 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId t_7cjSun73E).",
+   "linkNote": "Judul ongoing Fall 2026 Muse Indonesia (tayang perdana 9 Okt 2026, episode baru tiap Jumat 22.30 WIB — jadwal resmi e-muse). 11 episode terbit per 26 Des 2026. Episode 1–8 (video penuh, Takarir Indonesia) terverifikasi langsung dari kanal Muse Indonesia, 20 dan 28 Nov 2026. Episode 9 terverifikasi langsung dari kanal Muse Indonesia, 5 Des 2026 (videoId t_7cjSun73E). Episode 11 terverifikasi langsung dari kanal Muse Indonesia (@MuseIndonesia via oEmbed YouTube, durasi 1420 detik, sudah tayang), 26 Des 2026 (videoId M2yi6T8HjsQ).",
    "linkStatus": "partial",
    "mono": "暗",
    "poster": "https://media.kitsu.app/anime/49564/poster_image/large-6105ec1a399b3d3880691eb8f373e1aa.jpeg",
@@ -3473,6 +3483,6 @@
   }
  },
  "source": "Episode resmi dari kanal YouTube Muse Indonesia, Ani-One Asia, dan Ani-One Indonesia (Medialink). Hanya video yang channel-nya terverifikasi resmi yang dicantumkan.",
- "updatedAt": "2026-12-25",
- "version": "5.17"
+ "updatedAt": "2026-12-26",
+ "version": "5.18"
 }
